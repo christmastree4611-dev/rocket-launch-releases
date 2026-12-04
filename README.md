@@ -2,6 +2,8 @@
 
 Download **[Rocket Launch for Windows x64](https://github.com/christmastree4611-dev/rocket-launch-releases/releases/latest/download/RocketLaunch.exe)**. Open the launcher, select **Install**, then **Play**. Rocket Launch verifies each game release and keeps your player data in a separate directory.
 
+Rocket Launch checks for game updates when you select **Play** and downloads the matching Astarr* executable automatically. Choose **Verify game files** in Library or Settings to repair the installed game. An installed protected game supports local offline play.
+
 **[Download Rocket Cars 1.2.1 for Android (ARM64)](https://github.com/christmastree4611-dev/rocket-launch-releases/releases/download/RocketLaunch-v1.2.1/RocketCars-1.2.1-android-arm64.apk)**. To get future updates, open **Settings → Gameplay → Android Updates → Check for Update** in the game. On your phone, open **Profile → Player Account** to sign in with Google or GitHub.
 
 ## Use your existing Rocket Cars account
